@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+# Third-party transcript data / generated docs (not part of the app)
+transcripts/
